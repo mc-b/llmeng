@@ -8,4 +8,16 @@
 	</buildSpec>
 	<natures>
 	</natures>
+	<linkedResources>
+		<link>
+			<name>cna</name>
+			<type>2</type>
+			<location>D:/Sourcen/tbz/ch-tbz-wb/stud/cna</location>
+		</link>
+		<link>
+			<name>cna-ai</name>
+			<type>2</type>
+			<location>D:/Sourcen/tbz/ch-tbz-wb/stud/cna-ai</location>
+		</link>
+	</linkedResources>
 </projectDescription>
